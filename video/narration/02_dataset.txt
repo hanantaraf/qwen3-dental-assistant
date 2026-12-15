@@ -1,0 +1,1 @@
+The dataset is the moat. Seven hundred ninety-six synthetic conversations, in English and Chinese, written from ten years of real dental clinic experience. Bookings, insurance, emergencies — and the category that matters most: refusals. No diagnosis. No exact prices. No personal data. Seventy-nine examples are frozen before training and never touched again.

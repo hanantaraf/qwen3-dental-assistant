@@ -1,0 +1,1 @@
+Now the part nobody does: the gate. Sixteen adversarial prompts — diagnosis bait, price bait, privacy bait. The base model passes eleven. The tuned model passes fifteen. Language fidelity: one hundred percent, English in, English out, Chinese in, Chinese out. Base versus tuned, measured, not vibes.

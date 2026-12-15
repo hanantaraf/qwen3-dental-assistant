@@ -1,0 +1,1 @@
+Everything is public: the dataset generator, the training script, the gate, and the results. Serve it, teach it, train it — the full story is on my GitHub. Repo link on screen.

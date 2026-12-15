@@ -1,0 +1,1 @@
+One example. Ask the base model: do I need a root canal? It starts listing symptoms — basically diagnosing. Ask the tuned model: I can't diagnose, but I can book you a checkup. Would you like to come in today? That sentence is trained into the weights.

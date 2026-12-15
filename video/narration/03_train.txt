@@ -1,0 +1,1 @@
+Training: QLoRA, four-bit, rank sixteen, two epochs, ninety steps. On one A100, the whole run took two and a half minutes. Loss drops from point eight eight to point three three. Total cost, including evaluation: sixty-six cents. Not a typo.

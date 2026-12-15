@@ -1,5 +1,7 @@
 # Qwen3 Dental Assistant — QLoRA Fine-tune with Measured Quality Gates
 
+**🎬 Demo video (1:35): [video/p3_demo_video.mp4](video/p3_demo_video.mp4)**
+
 Train a small open model into a **bilingual (EN/ZH) dental front-desk assistant** —
 with safety behavior *trained into the weights*, not prompted, and a frozen
 quality gate to prove it.

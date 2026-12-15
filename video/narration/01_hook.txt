@@ -1,0 +1,1 @@
+Project one, I served the model. Project two, I taught it. Project three: I train it. This is QLoRA fine-tuning with receipts — a bilingual dental front-desk assistant, built from Qwen3-8B, with safety behavior trained into the weights and a frozen quality gate to prove it.
