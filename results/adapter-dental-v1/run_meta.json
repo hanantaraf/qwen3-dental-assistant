@@ -1,0 +1,9 @@
+{
+  "base": "Qwen/Qwen3-8B",
+  "data": "data/train.jsonl",
+  "epochs": 2.0,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "train_examples": 717
+}

@@ -1,0 +1,8 @@
+runs/
+logs/
+__pycache__/
+.DS_Store
+logs_run.out
+setup_remote.sh
+run_p3.sh
+eval_base.sh
